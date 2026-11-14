@@ -14,6 +14,12 @@ artifacts:
   capabilities/statsig-capability-edges.yml:
     method: unknown
     evidence: no authorship recorded
+  certification/observations-2026-11-11.jsonl:
+    method: unknown
+    evidence: no authorship recorded
+  certification/status.yml:
+    method: unknown
+    evidence: no authorship recorded
   changelog/statsig-changelog.yml:
     method: searched
     evidence: declared in the artifact
@@ -152,14 +158,23 @@ artifacts:
   collections/statsig-webhooks-api.postman_collection.json:
     method: unknown
     evidence: no authorship recorded
+  compliance/statsig-compliance.yml:
+    method: harvested
+    evidence: declared in the artifact
   conformance/statsig-conformance.yml:
     method: searched
     evidence: declared in the artifact
   conventions/statsig-conventions.yml:
     method: searched
     evidence: declared in the artifact
+  data-license/statsig-data-license.yml:
+    method: harvested
+    evidence: declared in the artifact
   data-model/statsig-data-model.yml:
     method: derived
+    evidence: declared in the artifact
+  eligibility/statsig-eligibility.yml:
+    method: harvested
     evidence: declared in the artifact
   errors/statsig-problem-types.yml:
     method: derived
@@ -206,6 +221,9 @@ artifacts:
   heartbeat/2026-11-06.yml:
     method: unknown
     evidence: no authorship recorded
+  heartbeat/2026-11-13.yml:
+    method: unknown
+    evidence: no authorship recorded
   integrations/_index.yml:
     method: generated
     evidence: carries an API Evangelist house phrase
@@ -236,7 +254,7 @@ artifacts:
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-02T082323.yml:
+  kin/checks-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -300,6 +318,9 @@ artifacts:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-11-02T082323.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   lifecycle/statsig-lifecycle.yml:
@@ -602,6 +623,9 @@ artifacts:
     evidence: declared in the artifact
   sla/statsig-sla.yml:
     method: generated
+    evidence: declared in the artifact
+  terms/statsig-terms-of-service.yml:
+    method: harvested
     evidence: declared in the artifact
   vocabulary/statsig-vocabulary.yml:
     method: unknown
